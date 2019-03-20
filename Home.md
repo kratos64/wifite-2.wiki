@@ -1,0 +1,1 @@
+To attack multiple WEP, WPA, and WPS encrypted networks in a row. This tool is customizable to be automated with only a few arguments. Wifite aims to be the “set it and forget it” wireless auditing tool. Wifi hacking tool together with aircrack .ng
